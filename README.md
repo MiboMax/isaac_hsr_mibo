@@ -148,6 +148,7 @@ The contact sensor USD file (`cube_contact_sensor.usd`) demonstrates tactile sen
 - Attach sensors to robot links (gripper, palm, etc.)
 - Read contact forces and locations
 - Implement force-based control strategies
+![示例图片](images/sensor_action_graph.png)
 
 ## API Reference
 
